@@ -1,0 +1,50 @@
+{
+  "appName": "Mind Scroll",
+  "splashSubtitle": "Scroll Less, Live More",
+  "welcomeTitle": "Scroll Less, Live More.",
+  "welcomeSubtitle": "Reconnect with reality. Mind Scroll helps you track and master your digital habits.",
+  "getStarted": "Get Started",
+  "welcomeToApp": "Welcome to Mind Scroll",
+  "continueWithGoogle": "Continue With Google",
+  "privacyPolicyAgreement": "By continuing, you have read and agree to our Privacy Policy",
+  "needHelp": "Need help?",
+  "english": "English",
+  "onboardingTitle1": "Wake up with a clear, focused mind",
+  "onboardingSubtitle1": "Every morning is a fresh start to protect your attention and stay present.",
+  "onboardingTitle2": "Then, the infinite scroll begins...",
+  "onboardingTitle3": "Unconscious scrolling drains your energy",
+  "reelsCount": "{count} reels",
+  "@reelsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reelsCountPlus": "{count}+ reels",
+  "@reelsCountPlus": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "continueButton": "Continue",
+  "support_is_currently_offline": "Support is currently offline. Please try again later.",
+  "onboardingTitle4": "Losing focus on things that truly matter",
+  "onboardingTitle5": "Take back control from the algorithms",
+  "onboardingTitle6": "Build healthier habits with Mind Scroll",
+  "onboardingSubtitle6": "Reclaim your focus, one scroll at a time.",
+  "onboardingTitle7": "Support our mission",
+  "onboardingSubtitle7": "Help more people break free from doomscrolling by rating us.",
+  "letsDoThisButton": "Let's Do This!",
+  "submitRatingButton": "Submit",
+  "chipStaySharp": "🧠 Work & Study",
+  "chipBePresent": "❤️ Real Connections",
+  "chipClearMind": "✌️ Inner Peace",
+  "chipImprovedSleep": "😴 Quality Sleep",
+  "chipFocusBetter": "🧘 Mindful Habits",
+  "benefitSleepTitle": "Sleep calmly and wake up refreshed",
+  "benefitFocusTitle": "Focus deeply on your daily goals",
+  "benefitMentalHealthTitle": "Improve your mental well-being"
+}
